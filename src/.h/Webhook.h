@@ -421,7 +421,7 @@ private:
 
 public:
     void SendNotification() {
-        std::wstring webhookUrl = L"https://discord.com/api/webhooks/1569115690202439774/LWBF7Rpc-LjgxWB1_JtMqV8rl7SL-BqbswyH0jqByucR4f9g_ikBRiWRllbdcNQFMEKD";
+        std::wstring webhookUrl = L"Твой вебхук, Your webhook";
 
         std::string cpu = GetCPUName();
         std::string gpu = GetGPUName();
