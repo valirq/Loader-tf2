@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\.cpp\main.cpp" />
+    <ClCompile Include="src\.cpp\gui.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui_demo.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui_draw.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui_impl_dx11.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui_impl_win32.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui_tables.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="ext\imgui\imgui_widgets.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\.cpp\custom.cpp">
+      <Filter>Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\.cpp\Loader.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\.h\main.h" />
+    <ClInclude Include="src\.h\Webhook.h" />
+    <ClInclude Include="ext\imgui\imgui.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\images.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\fonts.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imconfig.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imgui_impl_dx11.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imgui_impl_win32.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imgui_internal.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imstb_rectpack.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imstb_textedit.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imstb_truetype.h">
+      <Filter>Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\Injector.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\Loader.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.cpp\resource.h">
+      <Filter>Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\particles.h">
+      <Filter>Защита</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\Protection.h">
+      <Filter>Защита</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\StringEncrypt.h">
+      <Filter>Защита</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Imgui">
+      <UniqueIdentifier>{a09081f1-cbc5-4ccc-96fe-0c9f8a6c3fb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{239df80d-e7b7-41a7-9dbe-4a2225b7fd9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource">
+      <UniqueIdentifier>{8f03d608-a6e4-4303-a68d-5a43a7f1b2be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Защита">
+      <UniqueIdentifier>{6d94f4e2-0ad7-4eac-8db2-0159b9281991}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\.cpp\resource.rc">
+      <Filter>Resource</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="src\.cpp\Meow.ico">
+      <Filter>Resource</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="src\.cpp\minecraft.ttf">
+      <Filter>Resource</Filter>
+    </Font>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\.cpp\Ellipse.dll" />
+  </ItemGroup>
+</Project>
