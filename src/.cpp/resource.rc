@@ -1,0 +1,5 @@
+#include "resource.h"
+
+IDI_ICON1 ICON "Meow.ico"
+IDR_DLL1 BINARY "Ellipse.dll"
+IDR_MINECRAFT RCDATA "minecraft.ttf"
