@@ -584,7 +584,7 @@ namespace
             if (g_discordIcon) draw->AddImage((ImTextureID)g_discordIcon, discordIconMin, discordIconMax);
 
             if (hovered) ImGui::SetTooltip("Open Discord server");
-            if (clicked) ShellExecuteW(nullptr, L"open", L"Твой вебхук, Your webhook", nullptr, nullptr, SW_SHOWNORMAL);
+            if (clicked) ShellExecuteW(nullptr, L"open", L"Твоя ссылка дискорд, Your Discord link", nullptr, nullptr, SW_SHOWNORMAL);
         }
 
         {
