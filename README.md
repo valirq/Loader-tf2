@@ -4,4 +4,4 @@
 
 Hi. This is a simple loader made for friends - primarily for injection. Data is collected before every launch of the loader and sent via a webhook. There is no authorization system. A Windows antivirus bypass is performed via PowerShell. The loader was built for TF2.
 
-<img src="Nuq.png" alt="Unibox" width="640">
+<img src="Nuq.png" alt="Loader tf2" width="640">
