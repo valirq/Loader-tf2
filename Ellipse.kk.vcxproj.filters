@@ -1,120 +1,167 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
   <ItemGroup>
-    <ClCompile Include="src\.cpp\main.cpp" />
-    <ClCompile Include="src\.cpp\gui.cpp">
-      <Filter>Imgui</Filter>
-    </ClCompile>
     <ClCompile Include="ext\imgui\imgui.cpp">
-      <Filter>Imgui</Filter>
-    </ClCompile>
-    <ClCompile Include="ext\imgui\imgui_demo.cpp">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClCompile>
     <ClCompile Include="ext\imgui\imgui_draw.cpp">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClCompile>
     <ClCompile Include="ext\imgui\imgui_impl_dx11.cpp">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Backends</Filter>
     </ClCompile>
     <ClCompile Include="ext\imgui\imgui_impl_win32.cpp">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Backends</Filter>
     </ClCompile>
     <ClCompile Include="ext\imgui\imgui_tables.cpp">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClCompile>
     <ClCompile Include="ext\imgui\imgui_widgets.cpp">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClCompile>
-    <ClCompile Include="src\.cpp\custom.cpp">
-      <Filter>Imgui</Filter>
+    <ClCompile Include="src\.cpp\gui.cpp">
+      <Filter>Interface\Window</Filter>
     </ClCompile>
     <ClCompile Include="src\.cpp\Loader.cpp">
-      <Filter>Main</Filter>
+      <Filter>Application\Loader Flow</Filter>
+    </ClCompile>
+    <ClCompile Include="src\.cpp\main.cpp">
+      <Filter>Application\Entry Point</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="src\.h\main.h" />
-    <ClInclude Include="src\.h\Webhook.h" />
-    <ClInclude Include="ext\imgui\imgui.h">
-      <Filter>Imgui</Filter>
-    </ClInclude>
-    <ClInclude Include="src\.h\images.h">
-      <Filter>Imgui</Filter>
-    </ClInclude>
-    <ClInclude Include="src\.h\fonts.h">
-      <Filter>Imgui</Filter>
-    </ClInclude>
     <ClInclude Include="ext\imgui\imconfig.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="ext\imgui\imgui.h">
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClInclude>
     <ClInclude Include="ext\imgui\imgui_impl_dx11.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Backends</Filter>
     </ClInclude>
     <ClInclude Include="ext\imgui\imgui_impl_win32.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Backends</Filter>
     </ClInclude>
     <ClInclude Include="ext\imgui\imgui_internal.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClInclude>
     <ClInclude Include="ext\imgui\imstb_rectpack.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClInclude>
     <ClInclude Include="ext\imgui\imstb_textedit.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
     </ClInclude>
     <ClInclude Include="ext\imgui\imstb_truetype.h">
-      <Filter>Imgui</Filter>
+      <Filter>Dependencies\Dear ImGui\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\fonts.h">
+      <Filter>Interface\Assets\Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\images.h">
+      <Filter>Interface\Assets\Images</Filter>
     </ClInclude>
     <ClInclude Include="src\.h\Injector.h">
-      <Filter>Main</Filter>
+      <Filter>Application\Runtime</Filter>
     </ClInclude>
     <ClInclude Include="src\.h\Loader.h">
-      <Filter>Main</Filter>
+      <Filter>Application\Loader Flow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\.h\main.h">
+      <Filter>Application\Shared</Filter>
     </ClInclude>
     <ClInclude Include="src\.cpp\resource.h">
-      <Filter>Resource</Filter>
-    </ClInclude>
-    <ClInclude Include="src\.h\particles.h">
-      <Filter>Защита</Filter>
+      <Filter>Application</Filter>
     </ClInclude>
     <ClInclude Include="src\.h\Protection.h">
-      <Filter>Защита</Filter>
+      <Filter>Application\Security Interfaces</Filter>
     </ClInclude>
     <ClInclude Include="src\.h\StringEncrypt.h">
-      <Filter>Защита</Filter>
+      <Filter>Application\Security Interfaces</Filter>
     </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <Filter Include="Imgui">
-      <UniqueIdentifier>{a09081f1-cbc5-4ccc-96fe-0c9f8a6c3fb9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Main">
-      <UniqueIdentifier>{239df80d-e7b7-41a7-9dbe-4a2225b7fd9f}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Resource">
-      <UniqueIdentifier>{8f03d608-a6e4-4303-a68d-5a43a7f1b2be}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Защита">
-      <UniqueIdentifier>{6d94f4e2-0ad7-4eac-8db2-0159b9281991}</UniqueIdentifier>
-    </Filter>
+    <ClInclude Include="src\.h\Webhook.h">
+      <Filter>Application\Security Interfaces</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="src\.cpp\resource.rc">
-      <Filter>Resource</Filter>
+      <Filter>Resources\Script</Filter>
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
     <Image Include="src\.cpp\Meow.ico">
-      <Filter>Resource</Filter>
+      <Filter>Resources\Icons</Filter>
     </Image>
   </ItemGroup>
   <ItemGroup>
     <Font Include="src\.cpp\minecraft.ttf">
-      <Filter>Resource</Filter>
+      <Filter>Resources\Fonts</Filter>
     </Font>
   </ItemGroup>
   <ItemGroup>
-    <None Include="src\.cpp\Ellipse.dll" />
+    <None Include="src\.cpp\Ellipse.dll">
+      <Filter>Resources\Embedded Payload</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Application">
+      <UniqueIdentifier>{8ca61d38-2075-50bb-8204-bc55f73bbd1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies">
+      <UniqueIdentifier>{175826f0-2fc6-5fef-a899-4f41a7bdd5f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface">
+      <UniqueIdentifier>{d98f515d-5e77-538d-b39a-61d60426251b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{a1b3373f-0217-5c68-adca-41e5dc345a3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Entry Point">
+      <UniqueIdentifier>{6c2fc8ca-3c3f-500e-92d2-af1b0b0f143f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Loader Flow">
+      <UniqueIdentifier>{05a54bd7-2ed0-5a4d-9db7-64b20fd4b9ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Runtime">
+      <UniqueIdentifier>{86235838-fcfc-54c6-97cd-9ce32138ebe9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Shared">
+      <UniqueIdentifier>{8ff7256c-16ff-5f8d-985c-c650474e4d73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies\Dear ImGui">
+      <UniqueIdentifier>{6d6e30a3-2fbd-5692-a1c5-875ab96b9524}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Assets">
+      <UniqueIdentifier>{06e3e649-a861-551e-887e-79683ccb0d2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Window">
+      <UniqueIdentifier>{97799342-4611-508c-800a-f89e0471e702}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Embedded Payload">
+      <UniqueIdentifier>{f81599dc-bbf7-5ee1-9539-ea9eed18aa4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Fonts">
+      <UniqueIdentifier>{386342c5-37bd-5be0-9d07-ba44c147039d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Icons">
+      <UniqueIdentifier>{c2dec3e0-d668-5a17-bc37-997cf059aec7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Script">
+      <UniqueIdentifier>{eec712e2-84c8-5829-ab8c-65e57aace4d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies\Dear ImGui\Backends">
+      <UniqueIdentifier>{f8c7bf4c-e45b-5b4e-a235-e250a46df90a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dependencies\Dear ImGui\Core">
+      <UniqueIdentifier>{24042f6e-9c49-5080-8fd0-765471db6c49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Assets\Fonts">
+      <UniqueIdentifier>{a801eb49-23cc-5db6-99bf-ca07dc99765f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Assets\Images">
+      <UniqueIdentifier>{b6fe8d2e-5971-57ae-bc0b-a6b6bc4d022c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application\Security Interfaces">
+      <UniqueIdentifier>{60d8c493-9ce9-5d27-aee5-2c85de4c1196}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
 </Project>
